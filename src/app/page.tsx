@@ -42,8 +42,8 @@ export default function ExcursionHub() {
     zh: "在辽阔海洋中邂逅优雅的蝠鲼。",
   },
   duration: {
-    en: "3–4 Hours",
-    zh: "3–4小时",
+    en: "1–2 Hours",
+    zh: "1–2小时",
   },
   intensity: "Medium",
   bestTime: {
@@ -67,8 +67,8 @@ export default function ExcursionHub() {
     zh: "探索缤纷珊瑚礁，与海龟共游。",
   },
   duration: {
-    en: "3–4 Hours",
-    zh: "3–4小时",
+    en: "1–2 Hours",
+    zh: "1–2小时",
   },
   intensity: "Low",
   bestTime: {
@@ -92,8 +92,8 @@ export default function ExcursionHub() {
     zh: "前往宁静沙洲，享受私人烧烤体验。",
   },
   duration: {
-    en: "Half Day",
-    zh: "半天",
+   en: "4 Hours",
+    zh: "4小时",
   },
   intensity: "Low",
   bestTime: {
@@ -117,8 +117,8 @@ export default function ExcursionHub() {
     zh: "观赏野生海豚嬉戏。",
   },
   duration: {
-    en: "2–3 Hours",
-    zh: "2–3小时",
+    en: "1.5-2 Hours",
+    zh: "1.5-2小时",
   },
   intensity: "Low",
   bestTime: {
@@ -142,8 +142,8 @@ export default function ExcursionHub() {
     zh: "体验马尔代夫传统日落垂钓。",
   },
   duration: {
-    en: "3–4 Hours",
-    zh: "3–4小时",
+    en: "2 Hours",
+    zh: "2小时",
   },
   intensity: "Low",
   bestTime: {
@@ -167,8 +167,8 @@ export default function ExcursionHub() {
     zh: "使用现代技巧挑战多种大型鱼类。",
   },
   duration: {
-    en: "4–6 Hours",
-    zh: "4–6小时",
+    en: "3-4 Hours",
+    zh: "3-4小时",
   },
   intensity: "High",
   bestTime: {
@@ -192,8 +192,8 @@ export default function ExcursionHub() {
     zh: "体验独特的夜间海洋探险。",
   },
   duration: {
-    en: "2–3 Hours",
-    zh: "2–3小时",
+    en: "2 Hours",
+    zh: "2小时",
   },
   intensity: "Medium",
   bestTime: {
@@ -217,8 +217,8 @@ export default function ExcursionHub() {
     zh: "与海洋温柔巨人——鲸鲨一起浮潜。",
   },
   duration: {
-    en: "Full Day",
-    zh: "全天",
+    en: "Half Day",
+    zh: "半天",
   },
   intensity: "Medium",
   bestTime: {

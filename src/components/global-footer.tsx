@@ -55,8 +55,8 @@ const footerContent = {
       en: "Communications Desk",
       zh: "联络中心",
     },
-    email: "hello@seamoments.com",
-    phone: "+960 000-0000",
+    email: "seamoments@outlook.com",
+    phone: "+86 159 0879 7900",
     location: {
       en: "Maldives",
       zh: "马尔代夫",
