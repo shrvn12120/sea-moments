@@ -1,8 +1,9 @@
 "use client";
 
-import { AnchorIcon, ArrowUpIcon, MailboxIcon, MapPinAreaIcon, PhoneCallIcon } from "@phosphor-icons/react";
+import { AnchorIcon, ArrowUpIcon, MailboxIcon, MapPinAreaIcon, PhoneCallIcon, TiktokLogoIcon } from "@phosphor-icons/react";
 import React, { useEffect, useState } from "react";
 import { useLanguage } from "./contexts/language-provider";
+import Link from "next/link";
 
 
 export function GlobalFooter() {
@@ -20,35 +21,6 @@ const footerContent = {
     regNo: "REG NO: C1520/2026",
   },
 
-  links: {
-    title: {
-      en: "Manifest Links",
-      zh: "导航链接",
-    },
-    items: [
-      {
-        label: {
-          en: "001 / The Matrix",
-          zh: "001 / 探索矩阵",
-        },
-        href: "#experiences-section",
-      },
-      {
-        label: {
-          en: "02 / Expeditions Map",
-          zh: "02 / 行程地图",
-        },
-        disabled: true,
-      },
-      {
-        label: {
-          en: "03 / Media Archive",
-          zh: "03 / 媒体档案",
-        },
-        disabled: true,
-      },
-    ],
-  },
 
   contact: {
     title: {
@@ -56,11 +28,21 @@ const footerContent = {
       zh: "联络中心",
     },
     email: "seamoments@outlook.com",
-    phone: "+86 159 0879 7900",
+    phone: ["+86 159 0879 7900", "+960 7887099"],
     location: {
       en: "Maldives",
       zh: "马尔代夫",
     },
+    social:[
+      {
+        name: {
+          en: "Follow us on Douyin",
+          zh: "关注我们的抖音账号",
+        },
+        link:"https://www.douyin.com/video/7631920664156568177",
+        icon: <TiktokLogoIcon />
+      }
+    ]
   },
 
   footerMeta: {
@@ -125,31 +107,7 @@ const footerContent = {
             </div>
           </div>
 
-          {/* Links */}
-          <div className="md:col-span-3 space-y-4 font-mono text-xs tracking-widest text-zinc-400">
-            <div className="text-zinc-600 text-[10px] uppercase font-bold pb-1">
-              {footerContent.links.title[locale]}
-            </div>
-
-            <ul className="space-y-3">
-              {footerContent.links.items.map((item, i) => (
-                <li key={i}>
-                  {item.disabled ? (
-                    <span className="opacity-30 cursor-not-allowed">
-                      {item.label[locale]}
-                    </span>
-                  ) : (
-                    <a
-                      href={item.href}
-                      className="hover:text-amber-400 transition-colors"
-                    >
-                      {item.label[locale]}
-                    </a>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </div>
+          
 
           {/* Contact */}
           <div className="md:col-span-4 space-y-4 font-mono text-xs tracking-widest text-zinc-400">
@@ -161,20 +119,40 @@ const footerContent = {
               <li>
                 <a
                   href={`mailto:${footerContent.contact.email}`}
-                  className="hover:text-amber-400"
+                  className="hover:text-amber-400 flex gap-x-2"
                 >
-                  {footerContent.contact.email}
+                  <MailboxIcon /> {footerContent.contact.email}
                 </a>
               </li>
 
-              <li>
+             
+
+              {footerContent.contact.phone.map((p, i)=>(
+                 <li key={i}>
                 <a
-                  href={`tel:${footerContent.contact.phone}`}
-                  className="hover:text-amber-400"
+                  href={`tel:${p}`}
+                  className="hover:text-amber-400 flex gap-x-2"
                 >
-                  {footerContent.contact.phone}
+                 <PhoneCallIcon /> {p}
+                  
                 </a>
               </li>
+              ))}
+
+              {
+                footerContent.contact.social.map((soc, i)=>(
+                   <li key={i}>
+                <Link
+                target="_blank"
+                  href={soc.link}
+                  className="hover:text-amber-400 flex gap-x-2"
+                >
+                 {soc.icon} {soc.name[locale]}
+                  
+                </Link>
+                </li>
+                ))
+              }
 
               <li className="text-zinc-500">
                 {footerContent.contact.location[locale]}
@@ -193,13 +171,11 @@ const footerContent = {
 
             <span>{footerContent.footerMeta.rights[locale]}</span>
 
-            <span className="text-zinc-400">
-             {footerContent.footerMeta.footerBottom.time[locale]} — {currentTime || "00:00"} GMT+5
-            </span>
+            
           </div>
 
           <button
-            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            onClick={scrollToTop}
             className="hover:text-amber-400 transition-colors"
           >
             {footerContent.footerMeta.footerBottom.surfaceReturn[locale]}

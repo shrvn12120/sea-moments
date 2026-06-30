@@ -410,13 +410,6 @@ export default function ExcursionHub() {
         />
       </section>
 
-      {/* 3. GLOBAL RESERVATION SIDE DRAWER SHADCN SHEET */}
-      {/* <BookingDrawer 
-        isOpen={drawerOpen}
-        onClose={() => setDrawerOpen(false)}
-        selectedExcursion={activeSelection}
-      /> */}
-
     </main>
   );
 }
